@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería de Arte — Curaduría Contemporánea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">◼︎</span>
+        <span class="brand__name">Curaduría Contemporánea</span>
+      </div>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="#galeria">Obras</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <h1 class="hero__title">Una mirada íntima al arte contemporáneo</h1>
+        <p class="hero__subtitle">Explora una selección curada de obras, cuadros y pinturas. Sumérgete en su contexto, técnica y narrativa.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#galeria">Ver galería</a>
+          <a class="btn btn--ghost" href="#sobre">Conocer más</a>
+        </div>
+      </div>
+      <div class="hero__decor" aria-hidden="true"></div>
+    </section>
+
+    <section class="gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selección destacada</h2>
+          <p>Piezas con una fuerte impronta visual y conceptual.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <a class="card" href="#obra-1">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1600&auto=format&fit=crop" alt="Pintura abstracta con trazos en tonos cálidos" loading="lazy">
+              <figcaption>
+                <span class="card__title">Trazos en Silencio</span>
+                <span class="card__meta">A. Morales · Óleo sobre lienzo</span>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#obra-2">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1513351105273-8c5a6f2c3c56?q=80&w=1600&auto=format&fit=crop" alt="Paisaje expresionista con azules profundos" loading="lazy">
+              <figcaption>
+                <span class="card__title">Azul Profundo</span>
+                <span class="card__meta">L. Serra · Acrílico</span>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#obra-3">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1600&auto=format&fit=crop" alt="Retrato contemporáneo con paleta minimalista" loading="lazy">
+              <figcaption>
+                <span class="card__title">Rostro Fragmentado</span>
+                <span class="card__meta">N. Vega · Mixta</span>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#obra-4">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=1600&auto=format&fit=crop" alt="Texturas orgánicas y paleta terrosa" loading="lazy">
+              <figcaption>
+                <span class="card__title">Materia Viva</span>
+                <span class="card__meta">C. Duarte · Impasto</span>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#obra-5">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1600&auto=format&fit=crop" alt="Geometrías de colores vibrantes" loading="lazy">
+              <figcaption>
+                <span class="card__title">Geometría Interior</span>
+                <span class="card__meta">R. Ortiz · Serigrafía</span>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#obra-6">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?q=80&w=1600&auto=format&fit=crop" alt="Obra monocromática con relieve" loading="lazy">
+              <figcaption>
+                <span class="card__title">Blanco Sobre Blanco</span>
+                <span class="card__meta">E. Paredes · Relieve</span>
+              </figcaption>
+            </figure>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div class="container narrow">
+        <h2>Curaduría con intención</h2>
+        <p>Trabajamos con artistas que exploran identidad, materialidad y tiempo. Cada obra aquí presentada viene acompañada de una breve lectura que invita a una contemplación pausada.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="container narrow">
+        <h2>Contacto</h2>
+        <p>¿Te interesa una pieza o colaboración? Escríbenos a <a href="mailto:contacto@curaduria.art">contacto@curaduria.art</a>.</p>
+      </div>
+    </section>
+
+    <section id="obra-1" class="modal" aria-hidden="true">
+      <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+      <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="obra-1-title">
+        <a class="modal__close" href="#" aria-label="Cerrar">×</a>
+        <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=2000&auto=format&fit=crop" alt="Trazos en Silencio" />
+        <h3 id="obra-1-title">Trazos en Silencio</h3>
+        <p>La obra explora el intervalo entre gesto y pausa. Las capas de óleo se superponen dejando entrever decisiones, correcciones y silencios. Un equilibrio entre ímpetu y contención.</p>
+      </div>
+    </section>
+
+    <section id="obra-2" class="modal" aria-hidden="true">
+      <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+      <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="obra-2-title">
+        <a class="modal__close" href="#" aria-label="Cerrar">×</a>
+        <img src="https://images.unsplash.com/photo-1513351105273-8c5a6f2c3c56?q=80&w=2000&auto=format&fit=crop" alt="Azul Profundo" />
+        <h3 id="obra-2-title">Azul Profundo</h3>
+        <p>Un paisaje mental sumergido en gamas frías. Las transparencias del acrílico sugieren fondo marino y memoria, una deriva que avanza por capas.</p>
+      </div>
+    </section>
+
+    <section id="obra-3" class="modal" aria-hidden="true">
+      <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+      <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="obra-3-title">
+        <a class="modal__close" href="#" aria-label="Cerrar">×</a>
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2000&auto=format&fit=crop" alt="Rostro Fragmentado" />
+        <h3 id="obra-3-title">Rostro Fragmentado</h3>
+        <p>El retrato como mapa de tensiones. La figura se abre en planos que revelan estados afectivos, más que rasgos definidos. La materia se vuelve biografía.</p>
+      </div>
+    </section>
+
+    <section id="obra-4" class="modal" aria-hidden="true">
+      <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+      <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="obra-4-title">
+        <a class="modal__close" href="#" aria-label="Cerrar">×</a>
+        <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=2000&auto=format&fit=crop" alt="Materia Viva" />
+        <h3 id="obra-4-title">Materia Viva</h3>
+        <p>El impasto convoca luz y relieve. La textura orgánica se aproxima a lo geológico; cada surco retiene el tiempo del gesto y su huella.</p>
+      </div>
+    </section>
+
+    <section id="obra-5" class="modal" aria-hidden="true">
+      <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+      <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="obra-5-title">
+        <a class="modal__close" href="#" aria-label="Cerrar">×</a>
+        <img src="https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=2000&auto=format&fit=crop" alt="Geometría Interior" />
+        <h3 id="obra-5-title">Geometría Interior</h3>
+        <p>La obra dispone color y forma como pulsaciones rítmicas. Un diálogo entre precisión y juego, donde la estructura alberga el azar.</p>
+      </div>
+    </section>
+
+    <section id="obra-6" class="modal" aria-hidden="true">
+      <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+      <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="obra-6-title">
+        <a class="modal__close" href="#" aria-label="Cerrar">×</a>
+        <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?q=80&w=2000&auto=format&fit=crop" alt="Blanco Sobre Blanco" />
+        <h3 id="obra-6-title">Blanco Sobre Blanco</h3>
+        <p>Un ejercicio de sutileza material. El relieve introduce sombra y respiración; la monocromía escucha la luz y sus variaciones mínimas.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Curaduría Contemporánea. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
